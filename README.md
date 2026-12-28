@@ -211,6 +211,11 @@ The results describe textual representations of urban space, not observed activi
 
 The original datasets, figures and analysis results produced for this project are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), to the extent that the author holds the necessary rights.
 
-The material may be freely used, shared and adapted with appropriate attribution.
 
-Third-party content, including human-written descriptions collected from websites and Reddit, remains subject to its respective copyright and licensing terms.
+No exclusive copyright is claimed over purely AI-generated
+descriptions.
+
+Human-written descriptions and other third-party material are
+excluded from this license and remain subject to their respective
+copyright, licensing terms and applicable conditions of use.
+
