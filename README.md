@@ -1,15 +1,28 @@
-<<<<<<< HEAD
 # New Delhi, India – Spatial and Semantic Signatures
 
-**2026W 290706-1 Capstone Project | University of Vienna**
+**Author:** Verena Damiani  
+**University:** University of Vienna  
+**Course:** 2026W 290706-1 Capstone Project  
 
-This class project applies ideas and the workflow from *Perspective-Dependent Representation of Urban Regions in Foundation Models* to compare LLM-generated and human-written descriptions of New Delhi, India.
+## 1. Project Overview
 
-## Data
+This class project applies ideas and the workflow from *Whose City Is It? Perspective-Dependent Urban Representations in Foundation Models* (Karimi et al., 2026) to compare spatial and semantic signatures in LLM-generated and human-written descriptions of New Delhi, India.
+
+## 2. Study Area
+
+*“City of extremes! If you know you know.”* (Superb_Sweet_6098, 2026)
+
+New Delhi, India's capital, forms part of the wider National Capital Territory (NCT) of Delhi, while the National Capital Region (NCR) extends beyond its administrative boundaries. As Delhi and New Delhi are often used interchangeably, the spatial analysis covers the entire NCT.
+
+Delhi's socioeconomic inequalities, cultural and religious diversity, and contrasting urban environments make it a particularly relevant case study for perspective-dependent analysis.
+
+## 3. Data
 
 ### LLM-generated descriptions
 
-**1,440 descriptions** = 18 model configurations × 16 perspectives × 5 repetitions.
+The descriptions were generated using u:ai, the University of Vienna's AI platform.
+
+**1,440 descriptions** based on 18 model configurations, 16 perspectives and 5 repetitions.
 
 | Model | Temperature | Reasoning effort | Configs. |
 |---|---|---|---:|
@@ -20,13 +33,18 @@ This class project applies ideas and the workflow from *Perspective-Dependent Re
 | Mistral Large 3 | — | — | 1 |
 | Sonar Reasoning Pro | — | — | 1 |
 
-A dash indicates an unspecified or inapplicable setting.
+The 16 perspectives cover different demographic, socioeconomic, residential and religious backgrounds:
 
-**Perspectives:** single person, family of four, domestic student, international student, child (6–12), young adult (18–30), older adult (65+), first-time tourist, recent immigrant, long-term resident, low-, middle- and high-income residents, and Christian, Muslim and Hindu residents.
+- **Household:** single person, family of four
+- **Age:** child (6–12), young adult (18–30), older adult (65+)
+- **Education:** domestic student, international student
+- **Residential background:** first-time tourist, recent immigrant, long-term resident
+- **Income:** low-, middle- and high-income residents
+- **Religion:** Christian, Muslim and Hindu residents
 
 ### Human-written descriptions
 
-**19 non-empty descriptions** collected from the following sources:
+**19 descriptions** from 15 different sources.
 
 | Websites | Reddit |
 |---|---|
@@ -42,41 +60,108 @@ A dash indicates an unspecified or inapplicable setting.
 | Open Travel Guide | |
 | HalalZilla | |
 
-Original source URLs are included in `data/human/descriptions/descriptions.xlsx`. The two Delhi Tourism source labels are merged in the cosine similarity analysis, yielding 14 sources instead of 15.
+The two Delhi Tourism sources are merged for cosine similarity analysis, resulting in 14 sources.
 
-The final mention datasets contain 32,334 LLM and 1,235 human place mentions, and 14,395 LLM and 697 human named entity mentions.
+### Provided datasets
 
-## Methodology
+The following four datasets are provided separately for LLM-generated and human-written descriptions.
 
-- **Entity extraction:** GLiNER (named entity recognition), followed by cleaning and normalization using final normalization dictionaries.
-- **Geocoding:** Nominatim (OpenStreetMap) and ArcGIS; filtered results within the Delhi study area.
-- **Spatial signature:** Frequency-weighted Gaussian kernel density estimation (KDE), with a 2,500 m bandwidth and 100 m cell size in UTM Zone 43N (EPSG:32643).
-- **Semantic signature:** Jaccard similarity between normalized entity sets and cosine similarity between text embeddings generated with `text-embedding-3-large`.
+| File | Content |
+|---|---|
+| `raw_descriptions.xlsx` | Source descriptions before entity extraction |
+| `cleaned_descriptions.xlsx` | Cleaned descriptions and normalized entity lists |
+| `place_names.csv` | Extracted and normalized geographic entities, including coordinates |
+| `named_entities.csv` | Extracted and normalized non-geographic entities |
 
-### Similarity measures
+The raw LLM descriptions underwent initial text preprocessing, including the removal of LaTeX formatting and incomplete trailing sentences. Human source URLs are included in the cleaned description dataset.
 
-- **Jaccard index:** |A ∩ B| / |A ∪ B| on sets of unique normalized place names or named entities (0 = no overlap, 1 = identical). For the LLM–LLM comparisons, pairs involving empty entity sets are excluded from the mean.
-- **Cosine similarity:** Calculated using 3,072-dimensional embeddings of complete descriptions. Texts exceeding 8,000 tokens are split into chunks, averaged using token-count weights and normalized again. Human texts are aggregated by source.
-- **LLM–LLM cosine heatmaps:** Diagonal cells are the mean over the 10 distinct repetition pairs; off-diagonal cells are the mean over 25 comparisons.
-- **LLM–Human cosine heatmaps:** Each cell is the mean over five repetitions for one perspective, model configuration and human source.
+## 4. Methodology
 
-## Repository structure
+The workflow consists of five main steps:
+
+1. **Text generation and collection:** LLM-generated descriptions are obtained using u:ai across different models, configurations and perspectives. Human-written descriptions are collected from websites and Reddit.
+
+2. **Entity extraction and normalization:** Geographic and non-geographic entities are extracted using [GLiNER](https://github.com/urchade/GLiNER), followed by cleaning and normalization.
+
+3. **Geocoding:** Normalized place names are geocoded using [Nominatim](https://nominatim.org/) and ArcGIS. Results are filtered to the Delhi study area.
+
+4. **Spatial signature:** Frequency-weighted Gaussian kernel density estimation (KDE) is used to analyse the spatial distribution of place mentions.
+
+5. **Semantic signature:** Jaccard similarity and cosine similarity are used to compare entity sets and text embeddings.
+
+### Spatial signature
+
+| Parameter | Value |
+|---|---|
+| Method | Gaussian KDE |
+| Weighting | Place mention frequency |
+| Bandwidth | 2,500 m |
+| Cell size | 100 m |
+| Coordinate system | UTM Zone 43N (EPSG:32643) |
+
+### Semantic signature
+
+| Measure | Description |
+|---|---|
+| Jaccard similarity | Overlap between sets of unique normalized place names or named entities |
+| Cosine similarity | Similarity between 3,072-dimensional text embeddings generated with `text-embedding-3-large` |
+
+For cosine similarity, texts exceeding 8,000 tokens are split into chunks, averaged using token-count weights and normalized again. Human descriptions are aggregated by source.
+
+LLM–LLM cosine similarities are averaged across 10 distinct repetition pairs for diagonal cells and 25 comparisons for off-diagonal cells. LLM–human similarities are averaged across five repetitions.
+
+For LLM–LLM Jaccard comparisons, pairs involving empty entity sets are excluded from the mean.
+
+## 5. Results
+
+The repository contains **230 figures and 213 corresponding CSV files**, including KDE maps, similarity heatmaps, frequency tables and similarity matrices.
+
+### Spatial signature
+
+| Analysis | Maps | CSV |
+|---|---:|---:|
+| LLM KDE | 112 | 112 |
+| Human KDE | 15 | 15 |
+| **Total** | **127** | **127** |
+
+### Semantic signature
+
+| Analysis | Figures | CSV | Matrix size |
+|---|---:|---:|---|
+| LLM cross-perspective Jaccard | 18 | 1 | Combined table |
+| LLM cross-perspective cosine | 18 | 18 | 16 × 16 |
+| LLM cross-configuration cosine | 16 | 16 | 18 × 18 |
+| Human Jaccard | 2 | 2 | 15 × 15 |
+| LLM–human Jaccard | 32 | 32 | 18 × 15 |
+| LLM–human cosine | 16 | 16 | 18 × 14 |
+| Human–human cosine | 1 | 1 | 14 × 14 |
+| **Total** | **103** | **86** | |
+
+## 6. Repository Structure
 
 ```text
 ├── README.md
 ├── data/
 │   ├── llm/
 │   │   ├── descriptions/
+│   │   │   ├── raw_descriptions.xlsx
+│   │   │   └── cleaned_descriptions.xlsx
 │   │   ├── place_names/
 │   │   └── named_entities/
 │   └── human/
 │       ├── descriptions/
+│       │   ├── raw_descriptions.xlsx
+│       │   └── cleaned_descriptions.xlsx
 │       ├── place_names/
 │       └── named_entities/
 └── results/
     ├── spatial_signature/
     │   ├── llm/
+    │   │   ├── A_temperature_comparison/
+    │   │   └── B_model_comparison/
     │   └── human/
+    │       ├── websites/
+    │       └── reddit_subreddits/
     └── semantic_signature/
         ├── llm/
         │   ├── cross_perspective_jaccard_index/
@@ -89,45 +174,30 @@ The final mention datasets contain 32,334 LLM and 1,235 human place mentions, an
         └── human_human/
 ```
 
-## Results
+### Data dictionary
 
-| Analysis | Figures | CSV | Matrix size |
-|---|---:|---:|---|
-| LLM KDE | 112 | 112 | — |
-| Human KDE | 15 | 15 | — |
-| LLM cross-perspective Jaccard | 18 | 1 | Combined table |
-| LLM cross-perspective cosine | 18 | 18 | 16 × 16 |
-| LLM cross-configuration cosine | 16 | 16 | 18 × 18 |
-| Human Jaccard | 2 | 2 | 15 × 15 |
-| LLM–human Jaccard | 32 | 32 | 18 × 15 |
-| LLM–human cosine | 16 | 16 | 18 × 14 |
-| Human–human cosine | 1 | 1 | 14 × 14 |
-| **Total** | **230** | **213** | |
-
-## Data dictionary
-
-| Fields | Description |
+| Field(s) | Description |
 |---|---|
-| `description_id`, `mention_id` | Description and individual mention identifiers. Join tables using `description_id`. |
-| `model`, `perspective` | LLM identifier and assigned perspective. |
-| `temperature`, `reasoning_effort`, `repetition` | Generation settings and repetition number. |
-| `source`, `human_source`, `source_url` | Human source category, website/subreddit and URL. |
-| `description` | Description text used in the analysis. |
-| `place_names`, `named_entities` | JSON lists of distinct normalized names per description. |
-| `place_name`, `entity_name` | Original extracted name. |
-| `normalized_name`, `entity_type` | Final standardized name and entity category. |
-| `latitude`, `longitude` | WGS 84 coordinates in decimal degrees. |
+| `description_id`, `mention_id` | Unique description and mention identifiers |
+| `model`, `perspective` | LLM and assigned perspective |
+| `temperature`, `reasoning_effort`, `repetition` | Generation settings |
+| `source`, `human_source`, `source_url` | Human source information |
+| `description` | Description text |
+| `place_names`, `named_entities` | JSON lists of distinct normalized names |
+| `place_name`, `entity_name` | Original extracted name |
+| `normalized_name`, `entity_type` | Standardized name and entity category |
+| `latitude`, `longitude` | WGS 84 coordinates in decimal degrees |
 
-LLM = large language model; KDE = kernel density estimation; T = temperature; R = reasoning effort; XHigh = extra high. The description files retain the cleaned texts used in the analysis. Results describe textual representations, not observed activity or factual accuracy.
+Description and mention datasets can be linked using `description_id`.
 
-## Sources and tools
+The repository contains source descriptions, final processed datasets and analysis results. Intermediate preprocessing files are not included.
 
-- Background paper: *Perspective-Dependent Representation of Urban Regions in Foundation Models*.
-- Entity extraction: [GLiNER](https://github.com/urchade/GLiNER).
-- Geocoding: [Nominatim](https://nominatim.org/) and ArcGIS.
-- Text embeddings: OpenAI `text-embedding-3-large`.
-- Human descriptions: source-specific URLs are provided in the dataset.
-=======
-# CapstoneProject2026-NewDelhi-India
-Capstone Project 2026: Analysis of spatial and semantic signatures in descriptions of New Delhi, India, generated by large language models and written by humans, using named entity recognition, geocoding, kernel density estimation, Jaccard similarity and text embeddings.
->>>>>>> 0ed8c7752ef99c3dec32144b3c70230fc6883e81
+The results describe textual representations of urban space, not observed activity or factual accuracy.
+
+## 7. References
+
+Government of NCT of Delhi. (2024). *[Economic Survey of Delhi 2023–24](https://delhiplanning.delhi.gov.in/sites/default/files/Planning/important-news/economic_survey_of_delhi_2023-24_english.pdf).*
+
+Karimi, M., Janowicz, K., Abbasi, O. R., Huang, Y., Liu, Z., Wang, S., Süß, A., & Fortacz-Lazan, A. (2026). *[Whose City Is It? Perspective-Dependent Urban Representations in Foundation Models](https://fm4urban.github.io/papers/607.pdf).* 1st Workshop on Foundation Models for Urban Analytics and Intelligence (FM4Urban 2026), ECML PKDD 2026.
+
+Superb_Sweet_6098. (2026, July 15). [City of extremes! If you know you know](https://www.reddit.com/r/NewDelhi/comments/1uwm6kh/comment/oxmj2bh/) [Comment on the post "What is delhi for you?"]. Reddit.
