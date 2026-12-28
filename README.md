@@ -10,9 +10,9 @@ This project compares spatial and semantic signatures in LLM-generated and human
 
 *“City of extremes! If you know you know.”* ([Superb_Sweet_6098, 2026](https://www.reddit.com/r/NewDelhi/comments/1uwm6kh/comment/oxmj2bh/))
 
-New Delhi, India's capital, forms part of the wider National Capital Territory (NCT) of Delhi, while the National Capital Region (NCR) extends beyond its administrative boundaries. As Delhi and New Delhi are often used interchangeably, the spatial analysis covers the entire NCT.
+New Delhi, India's capital, forms part of the wider National Capital Territory (NCT) of Delhi, while the National Capital Region (NCR) extends beyond its administrative boundaries. As Delhi and New Delhi are often used interchangeably, the spatial analysis covers the entire NCT. (National Capital Region Planning Board [NCRPB], n.d.)
 
-Delhi's socioeconomic inequalities, cultural and religious diversity, and contrasting urban environments make it a particularly relevant case study for perspective-dependent analysis.
+Delhi's socioeconomic inequalities, cultural and religious diversity, and contrasting urban environments make it a particularly interesting case study for perspective-dependent analysis.
 
 ## 2. Results
 
@@ -124,6 +124,7 @@ The workflow has five main steps:
 
 ## 6. Repository Structure
 
+```text
 ├── README.md
 ├── data/
 │   ├── llm/
@@ -160,6 +161,17 @@ The workflow has five main steps:
         │   ├── jaccard_index/
         │   └── cosine_similarity/
         └── human_human/
+```
+
+- `data/`: Source descriptions and final processed datasets, provided separately for LLM-generated and human-written descriptions.
+  - `descriptions/`: Raw and cleaned descriptions, including normalized entity lists.
+  - `place_names/`: Extracted and normalized geographic entities, including coordinates.
+  - `named_entities/`: Extracted and normalized non-geographic entities.
+- `results/`: Figures and corresponding CSV files.
+  - `spatial_signature/`: KDE maps and place mention frequency tables for different LLM configurations, perspectives and human sources.
+  - `semantic_signature/`: Jaccard and cosine similarity analyses across perspectives, model configurations and human sources, including comparisons between LLM-generated and human-written descriptions.
+
+Intermediate preprocessing files are not included.
 
 The repository contains source descriptions, final processed datasets and analysis results. Intermediate preprocessing files are not included.
 
@@ -170,3 +182,9 @@ The original datasets, figures and analysis results produced for this project ar
 No exclusive copyright is claimed over purely AI-generated descriptions.
 
 Human-written descriptions and other third-party material are excluded from this license and remain subject to their respective copyright, licensing terms and applicable conditions of use.
+
+8. References
+   
+Superb_Sweet_6098. (2026, July 15). City of extremes! If you know you know [Comment on the post "What is delhi for you?"]. Reddit.
+
+National Capital Region Planning Board. (n.d.). NCR constituent areas. https://www.ncrpb.nic.in/ncrconstituent.html
