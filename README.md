@@ -183,7 +183,7 @@ No exclusive copyright is claimed over purely AI-generated descriptions.
 
 Human-written descriptions and other third-party material are excluded from this license and remain subject to their respective copyright, licensing terms and applicable conditions of use.
 
-8. References
+## 8. References
    
 Superb_Sweet_6098. (2026, July 15). City of extremes! If you know you know [Comment on the post "What is delhi for you?"]. Reddit.
 
