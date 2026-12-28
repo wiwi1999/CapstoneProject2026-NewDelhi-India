@@ -1,0 +1,703 @@
+﻿description_id,mention_id,source,human_source,source_url,entity_name,normalized_name,entity_type
+human_websites_001,M0036405,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Government of India,Government of India,government institution
+human_websites_001,M0036410,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,New Delhi Municipal Council,New Delhi Municipal Council,government institution
+human_websites_001,M0036411,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,NDMC,New Delhi Municipal Council (NDMC),government institution
+human_websites_001,M0036415,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,George V,George V,historical figure
+human_websites_001,M0036416,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Delhi Durbar,Delhi Durbar,festival
+human_websites_001,M0036417,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Edwin Lutyens,Edwin Lutyens,historical figure
+human_websites_001,M0036418,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Herbert Baker,Herbert Baker,historical figure
+human_websites_001,M0036419,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Governor-General Irwin,Lord Irwin,historical figure
+human_websites_001,M0036422,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Mughal Empire,Mughal Empire,government institution
+human_websites_001,M0036423,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,British administration,British administration,government institution
+human_websites_001,M0036424,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,British Indian Empire,British Indian Empire,organization
+human_websites_001,M0036425,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Government of British India,Government of British India,government institution
+human_websites_001,M0036426,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,"Land Acquisition Act, 1894","Land Acquisition Act, 1894",festival
+human_websites_001,M0036427,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Delhi Durbar,Delhi Durbar,festival
+human_websites_001,M0036428,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,George V,George V,historical figure
+human_websites_001,M0036429,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,George V,George V,historical figure
+human_websites_001,M0036431,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Edwin Lutyens,Edwin Lutyens,historical figure
+human_websites_001,M0036432,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Herbert Baker,Herbert Baker,historical figure
+human_websites_001,M0036433,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Sobha Singh,Sobha Singh,historical figure
+human_websites_001,M0036434,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,A.E.P. Griessen,A. E. P. Griessen,historical figure
+human_websites_001,M0036435,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,William Mustoe,William Mustoe,person
+human_websites_001,M0036437,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Viceroy Irwin,Lord Irwin,historical figure
+human_websites_001,M0036440,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Delhi Town Planning Committee,Delhi Town Planning Committee,organization
+human_websites_001,M0036441,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,George Swinton,George Swinton,historical figure
+human_websites_001,M0036442,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,John A. Brodie,John A. Brodie,historical figure
+human_websites_001,M0036450,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Delhi Durbar,Delhi Durbar,festival
+human_websites_001,M0036456,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,government of India,Government of India,government institution
+human_websites_001,M0036480,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,"Prince Arthur, 1st Duke of Connaught","Prince Arthur, 1st Duke of Connaught",historical figure
+human_websites_001,M0036481,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Robert Tor Russell,Robert Tor Russell,person
+human_websites_001,M0036482,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Public Works Department,Public Works Department,government institution
+human_websites_001,M0036483,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,PWD,Public Works Department,organization
+human_websites_001,M0036485,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Delhi Legislative Assembly,Delhi Legislative Assembly,government institution
+human_websites_001,M0036487,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,British Raj,British Raj,government institution
+human_websites_001,M0036489,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Government of India,Government of India,government institution
+human_websites_001,M0036496,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Central Public Works Department,Central Public Works Department,organization
+human_websites_001,M0036497,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,CPWD,Central Public Works Department,organization
+human_websites_001,M0036502,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Mercer,Mercer,organization
+human_websites_001,M0036503,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,World Health Organization,World Health Organization,organization
+human_websites_001,M0036504,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,United States Environmental Protection Agency,United States Environmental Protection Agency,organization
+human_websites_001,M0036505,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,IQAir,IQAir,organization
+human_websites_001,M0036506,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Delhi government,Government of Delhi,organization
+human_websites_001,M0036511,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,court,Court,government institution
+human_websites_001,M0036512,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,court,Court,government institution
+human_websites_001,M0036513,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,taxis,taxis,transport service
+human_websites_001,M0036514,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Uber Delhi,Uber Delhi,transport service
+human_websites_001,M0036516,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Indian Medical Association,Indian Medical Association,organization
+human_websites_001,M0036517,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,World Health Organization,World Health Organization,organization
+human_websites_001,M0036518,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,IIT Bombay,Indian Institute of Technology Bombay,educational institution
+human_websites_001,M0036520,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Washington University,Washington University,educational institution
+human_websites_001,M0036521,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Aerosol and Air Quality Research Facility,Aerosol and Air Quality Research Facility,organization
+human_websites_001,M0036522,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,WHO,World Health Organization,government institution
+human_websites_001,M0036523,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,New Delhi Municipal Council,New Delhi Municipal Council,government institution
+human_websites_001,M0036524,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Hindi,Hindi,language
+human_websites_001,M0036525,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,English,English,language
+human_websites_001,M0036526,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Hinduism,Hinduism,religion
+human_websites_001,M0036527,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Muslims,Muslims,religion
+human_websites_001,M0036528,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Christians,Christianity,religion
+human_websites_001,M0036529,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Sikhs,Sikhism,religion
+human_websites_001,M0036530,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Jains,Jains,religion
+human_websites_001,M0036531,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Parsis,Parsis,religion
+human_websites_001,M0036532,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Buddhists,Buddhists,religion
+human_websites_001,M0036533,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Jews,Jews,religion
+human_websites_001,M0036534,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Central Government of India,Government of India,government institution
+human_websites_001,M0036535,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Government of Delhi,Government of the National Capital Territory of Delhi,government institution
+human_websites_001,M0036538,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,New Delhi Municipal Council,New Delhi Municipal Council,government institution
+human_websites_001,M0036539,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,NDMC,New Delhi Municipal Council (NDMC),government institution
+human_websites_001,M0036540,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Municipal Corporation of Delhi,Municipal Corporation of Delhi,government institution
+human_websites_001,M0036541,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Delhi Cantonment Board,Delhi Cantonment Board,government institution
+human_websites_001,M0036542,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,New Delhi Municipal Council,New Delhi Municipal Council,government institution
+human_websites_001,M0036543,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Legislative Assembly,Legislative Assembly,government institution
+human_websites_001,M0036548,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Municipal Corporation of Delhi,Municipal Corporation of Delhi,government institution
+human_websites_001,M0036550,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,World Wealth Report,World Wealth Report,organization
+human_websites_001,M0036552,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Economic Survey of Delhi,Economic Survey of Delhi,government institution
+human_websites_001,M0036558,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Republic Day,Republic Day,festival
+human_websites_001,M0036559,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Independence Day,Independence Day,festival
+human_websites_001,M0036560,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Gandhi Jayanti,Gandhi Jayanti,festival
+human_websites_001,M0036562,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Independence Day,Independence Day,festival
+human_websites_001,M0036563,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Republic Day Parade,Republic Day Parade,festival
+human_websites_001,M0036564,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Diwali,Diwali,festival
+human_websites_001,M0036565,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Maha Shivaratri,Maha Shivaratri,festival
+human_websites_001,M0036566,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Teej,Teej,festival
+human_websites_001,M0036567,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Durga Puja,Durga Puja,festival
+human_websites_001,M0036568,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Chhath Puja,Chhath Puja,festival
+human_websites_001,M0036569,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Mahavir Jayanti,Mahavir Jayanti,festival
+human_websites_001,M0036570,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Guru Nanak Jayanti,Guru Nanak Gurpurab,festival
+human_websites_001,M0036571,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Holi,Holi,festival
+human_websites_001,M0036572,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Lohri,Lohri,festival
+human_websites_001,M0036573,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Eid ul-Fitr,Eid al-Fitr,festival
+human_websites_001,M0036574,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Eid ul-Adha,Eid al-Adha,festival
+human_websites_001,M0036575,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Easter,Easter,festival
+human_websites_001,M0036576,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Raksha Bandhan,Raksha Bandhan,festival
+human_websites_001,M0036577,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Christmas,Christmas,festival
+human_websites_001,M0036578,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Qutub Festival,Qutub Festival,festival
+human_websites_001,M0036580,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Kite Flying Festival,Kite-flying festival,festival
+human_websites_001,M0036581,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,International Mango Festival,International Mango Festival,festival
+human_websites_001,M0036582,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Vasant Panchami,Vasant Panchami,festival
+human_websites_001,M0036584,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Japanese Buddhist,Japanese Buddhism,religion
+human_websites_001,M0036587,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Buddha,Buddha,historical figure
+human_websites_001,M0036588,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Dalai Lama,Dalai Lama,historical figure
+human_websites_001,M0036594,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Indian Army,Indian Army,organization
+human_websites_001,M0036595,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,British Raj,British Raj,organization
+human_websites_001,M0036596,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,World War I,World War I,festival
+human_websites_001,M0036597,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Third Anglo-Afghan War,Third Anglo-Afghan War,festival
+human_websites_001,M0036600,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Republic Day,Republic Day,festival
+human_websites_001,M0036601,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Beating retreat,Beating Retreat,festival
+human_websites_001,M0036603,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Mahatma Gandhi,Mahatma Gandhi,historical figure
+human_websites_001,M0036606,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Maharaja Jai Singh II,Maharaja Jai Singh II,historical figure
+human_websites_001,M0036618,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,New Delhi Municipal Council,New Delhi Municipal Council,organization
+human_websites_001,M0036619,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,NDMC,New Delhi Municipal Council (NDMC),organization
+human_websites_001,M0036620,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Swachh Survekshan 2017,Swachh Survekshan 2017,festival
+human_websites_001,M0036622,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Edwin Lutyens,Edwin Lutyens,historical figure
+human_websites_001,M0036624,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Hindi,Hindi,language
+human_websites_001,M0036625,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Hindi,Hindi,language
+human_websites_001,M0036629,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,government of India,Government of India,government institution
+human_websites_001,M0036632,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Herbert Baker,Herbert Baker,person
+human_websites_001,M0036634,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Architecture,Architecture,art form
+human_websites_001,M0036635,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,architecture,Architecture,art form
+human_websites_001,M0036636,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Hindu,Hinduism,religion
+human_websites_001,M0036638,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,architecture,Architecture,art form
+human_websites_001,M0036639,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,architecture,Architecture,art form
+human_websites_001,M0036641,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Palladian,Palladian architecture,art form
+human_websites_001,M0036642,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Viceroy Hardinge,Lord Hardinge,historical figure
+human_websites_001,M0036643,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,E.B. Havell,E. B. Havell,historical figure
+human_websites_001,M0036644,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Ministry of Housing and Urban Affairs,Ministry of Housing and Urban Affairs,government institution
+human_websites_001,M0036645,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Government of India,Government of India,government institution
+human_websites_001,M0036646,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Delhi Flying Club,Delhi Flying Club,organization
+human_websites_001,M0036647,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,de Havilland Moth,de Havilland Moth,organization
+human_websites_001,M0036650,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,president,president,person
+human_websites_001,M0036654,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Airports Council International,Airports Council International,organization
+human_websites_001,M0036655,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Airports Council International,Airports Council International,organization
+human_websites_001,M0036656,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Delhi Transport Corporation,Delhi Transport Corporation,organization
+human_websites_001,M0036657,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,DTC,Delhi Transport Corporation,organization
+human_websites_001,M0036659,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Taxis,taxis,transport service
+human_websites_001,M0036660,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Auto Rickshaws,Auto-rickshaw,transport service
+human_websites_001,M0036661,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Northern Railway,Northern Railway,organization
+human_websites_001,M0036662,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Delhi Ring Railway,Delhi Ring Railway,transport service
+human_websites_001,M0036669,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Mitsubishi-ROTEM,Mitsubishi-Rotem,brand
+human_websites_001,M0036670,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Bombardier MOVIA,Bombardier MOVIA,brand
+human_websites_001,M0036671,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Mitsubishi-ROTEM,Mitsubishi-Rotem,brand
+human_websites_001,M0036674,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Delhi Metro Rail Corporation Limited,Delhi Metro Rail Corporation Limited,organization
+human_websites_001,M0036676,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Government of India,Government of India,government institution
+human_websites_001,M0036677,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Government of National Capital Territory of Delhi,Government of the National Capital Territory of Delhi,organization
+human_websites_001,M0036678,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Ministry of Urban Development,Ministry of Urban Development,government institution
+human_websites_001,M0036679,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Government of India,Government of India,government institution
+human_websites_001,M0036682,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,metro rail,metro rail,transport service
+human_websites_001,M0036683,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,monorail,Monorail service,transport service
+human_websites_001,M0036687,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,E. Sreedharan,E. Sreedharan,person
+human_websites_001,M0036692,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,French government,Government of France,organization
+human_websites_001,M0036694,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,2010 Commonwealth Games,2010 Commonwealth Games,festival
+human_websites_001,M0036695,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Delhi Half Marathon,Delhi Half Marathon,festival
+human_websites_001,M0036696,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,1951 Asian Games,1951 Asian Games,festival
+human_websites_001,M0036697,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Asian Games,Asian Games,festival
+human_websites_001,M0036700,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,2010 Commonwealth Games,2010 Commonwealth Games,festival
+human_websites_001,M0036701,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,1992 Summer Olympics,1992 Summer Olympics,festival
+human_websites_001,M0036703,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,Asian and Pacific Centre for Transfer of Technology,Asian and Pacific Centre for Transfer of Technology,organization
+human_websites_001,M0036704,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,UNESCAP,United Nations Economic and Social Commission for Asia and the Pacific,organization
+human_websites_001,M0036705,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,UN,United Nations,organization
+human_websites_001,M0036706,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,UNDP,United Nations Development Programme,organization
+human_websites_001,M0036707,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,UNODC,United Nations Office on Drugs and Crime,organization
+human_websites_001,M0036708,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,UNESCO,UNESCO,organization
+human_websites_001,M0036709,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,UNICEF,United Nations Children's Fund,organization
+human_websites_001,M0036710,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,WFP,World Food Programme,organization
+human_websites_001,M0036711,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,UNV,United Nations Volunteers,organization
+human_websites_001,M0036712,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,UNCTAD,United Nations Conference on Trade and Development,organization
+human_websites_001,M0036713,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,FAO,Food and Agriculture Organization (FAO),organization
+human_websites_001,M0036714,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,UNFPA,United Nations Population Fund,organization
+human_websites_001,M0036715,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,WHO,World Health Organization,organization
+human_websites_001,M0036716,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,World Bank,World Bank,organization
+human_websites_001,M0036717,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,ILO,International Labour Organization,organization
+human_websites_001,M0036718,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,IMF,International Monetary Fund,organization
+human_websites_001,M0036719,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,UNIFEM,United Nations Development Fund for Women,organization
+human_websites_001,M0036721,websites,Wikipedia,https://en.wikipedia.org/wiki/New_Delhi,UNAIDS,United Nations Office on Drugs and Crime,organization
+human_websites_002,M0036723,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Hindi,Hindi,language
+human_websites_002,M0036724,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Urdu,Urdu,language
+human_websites_002,M0036727,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Edwin Lutyens,Edwin Lutyens,person
+human_websites_002,M0036728,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Herbert Baker,Herbert Baker,person
+human_websites_002,M0036729,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Government of India,Government of India,government institution
+human_websites_002,M0036732,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,British Raj,British Raj,government institution
+human_websites_002,M0036733,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,New Delhi Municipal Council,New Delhi Municipal Council,organization
+human_websites_002,M0036734,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,NDMC,New Delhi Municipal Council (NDMC),organization
+human_websites_002,M0036735,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,NDMC,New Delhi Municipal Council (NDMC),organization
+human_websites_002,M0036736,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,union government,Union government,organization
+human_websites_002,M0036737,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,King-Emperor George V,King George V,historical figure
+human_websites_002,M0036738,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Edwin Lutyens,Edwin Lutyens,person
+human_websites_002,M0036739,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Herbert Baker,Herbert Baker,person
+human_websites_002,M0036751,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,New Delhi Municipal Council,New Delhi Municipal Council,government institution
+human_websites_002,M0036752,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Hindi,Hindi,language
+human_websites_002,M0036754,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,English,English,language
+human_websites_002,M0036757,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,International Tourist Bureau,International Tourist Bureau,organization
+human_websites_002,M0036760,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Visa,Visa,brand
+human_websites_002,M0036761,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Mastercard,Mastercard,brand
+human_websites_002,M0036762,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,RuPay,RuPay,brand
+human_websites_002,M0036764,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,clerk,Clerk,person
+human_websites_002,M0036776,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Delhi Police,Delhi Police,organization
+human_websites_002,M0036778,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Delhi Police,Delhi Police,organization
+human_websites_002,M0036781,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Delhi Police,Delhi Police,organization
+human_websites_002,M0036782,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,police,Police,organization
+human_websites_002,M0036788,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Volvo,Volvo,brand
+human_websites_002,M0036792,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Airport Express,Airport Express,transport service
+human_websites_002,M0036797,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Green Line,Green Line,transport service
+human_websites_002,M0036798,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Green Line,Green Line,transport service
+human_websites_002,M0036800,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Orange Line,Orange Line,transport service
+human_websites_002,M0036801,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Airport Express,Airport Express,transport service
+human_websites_002,M0036804,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Grey Line,Delhi Metro Grey Line,transport service
+human_websites_002,M0036806,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,DTC,Delhi Transport Corporation,transport service
+human_websites_002,M0036807,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Delhi Transport Corporation,Delhi Transport Corporation,organization
+human_websites_002,M0036809,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Edwin Lutyens,Edwin Lutyens,historical figure
+human_websites_002,M0036810,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Herbert Baker,Herbert Baker,historical figure
+human_websites_002,M0036813,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,President of India,President of India,government institution
+human_websites_002,M0036827,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Republic Day Parade,Republic Day Parade,festival
+human_websites_002,M0036828,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Republic Day,Republic Day,festival
+human_websites_002,M0036829,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,President,president,historical figure
+human_websites_002,M0036830,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,McDonald's,McDonald's,brand
+human_websites_002,M0036837,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,chaat,Chaat,food
+human_websites_002,M0036841,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,spicy parathas,Paratha,food
+human_websites_002,M0036842,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,desserts,Desserts,food
+human_websites_002,M0036844,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Delhi Police,Delhi Police,organization
+human_websites_002,M0036847,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,IRCTC,Indian Railway Catering and Tourism Corporation,organization
+human_websites_002,M0036850,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Airtel,Airtel,brand
+human_websites_002,M0036851,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Jio,Jio,brand
+human_websites_002,M0036852,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Vi,Vi,brand
+human_websites_002,M0036857,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Bank of Baroda,Bank of Baroda,organization
+human_websites_002,M0036858,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,State Bank of India,State Bank of India,organization
+human_websites_002,M0036867,websites,Wikivoyage,https://en.wikivoyage.org/wiki/New_Delhi,Shah Jahan,Shah Jahan,historical figure
+human_websites_003,M0036870,websites,Tripoto,https://www.tripoto.com/new-delhi,Delhi Tourism,Delhi Tourism,organization
+human_websites_003,M0036871,websites,Tripoto,https://www.tripoto.com/new-delhi,Delhi Tourism,Delhi Tourism,organization
+human_websites_003,M0036876,websites,Tripoto,https://www.tripoto.com/new-delhi,Siddharth Sahani,Siddharth Sahani,person
+human_websites_003,M0036877,websites,Tripoto,https://www.tripoto.com/new-delhi,state-sponsored buses,State-sponsored bus services,transport service
+human_websites_003,M0036878,websites,Tripoto,https://www.tripoto.com/new-delhi,radio cabs,Radio Cabs,transport service
+human_websites_003,M0036879,websites,Tripoto,https://www.tripoto.com/new-delhi,autorickshaws,auto-rickshaws,transport service
+human_websites_003,M0036880,websites,Tripoto,https://www.tripoto.com/new-delhi,private buses,Private buses,transport service
+human_websites_003,M0036882,websites,Tripoto,https://www.tripoto.com/new-delhi,Bahai,Baháʼí Faith,religion
+human_websites_003,M0036883,websites,Tripoto,https://www.tripoto.com/new-delhi,Bahai,Baháʼí Faith,religion
+human_websites_003,M0036884,websites,Tripoto,https://www.tripoto.com/new-delhi,Adib Roy,Adib Roy,person
+human_websites_003,M0036885,websites,Tripoto,https://www.tripoto.com/new-delhi,Humayun,Humayun,historical figure
+human_websites_003,M0036886,websites,Tripoto,https://www.tripoto.com/new-delhi,Humayun,Humayun,historical figure
+human_websites_003,M0036887,websites,Tripoto,https://www.tripoto.com/new-delhi,Tanay Kotecha,Tanay Kotecha,person
+human_websites_003,M0036890,websites,Tripoto,https://www.tripoto.com/new-delhi,Tanay Kotecha,Tanay Kotecha,person
+human_websites_003,M0036893,websites,Tripoto,https://www.tripoto.com/new-delhi,Vijay Verma,Vijay Verma,person
+human_websites_003,M0036894,websites,Tripoto,https://www.tripoto.com/new-delhi,David Green,David Green,person
+human_websites_003,M0036897,websites,Tripoto,https://www.tripoto.com/new-delhi,Ankur Dauneria,Ankur Dauneria,person
+human_websites_003,M0036898,websites,Tripoto,https://www.tripoto.com/new-delhi,Rupam Das,Rupam Das,person
+human_websites_003,M0036900,websites,Tripoto,https://www.tripoto.com/new-delhi,Brillist Design,Brillist Design,brand
+human_websites_003,M0036902,websites,Tripoto,https://www.tripoto.com/new-delhi,Jacek Blazejewski,Jacek Błażejewski,person
+human_websites_003,M0036905,websites,Tripoto,https://www.tripoto.com/new-delhi,Terry Bowker,Terry Bowker,person
+human_websites_003,M0036913,websites,Tripoto,https://www.tripoto.com/new-delhi,parathas,Paratha,food
+human_websites_003,M0036915,websites,Tripoto,https://www.tripoto.com/new-delhi,North Indian food,North Indian cuisine,food
+human_websites_003,M0036918,websites,Tripoto,https://www.tripoto.com/new-delhi,Delhi Tourism,Delhi Tourism,organization
+human_websites_003,M0036919,websites,Tripoto,https://www.tripoto.com/new-delhi,Delhi Tourism,Delhi Tourism,organization
+human_websites_003,M0036923,websites,Tripoto,https://www.tripoto.com/new-delhi,Siddharth Sahani,Siddharth Sahani,person
+human_websites_003,M0036927,websites,Tripoto,https://www.tripoto.com/new-delhi,state-sponsored buses,State-sponsored bus services,transport service
+human_websites_003,M0036929,websites,Tripoto,https://www.tripoto.com/new-delhi,autorickshaws,auto-rickshaws,transport service
+human_websites_003,M0036930,websites,Tripoto,https://www.tripoto.com/new-delhi,private buses,Private buses,transport service
+human_websites_003,M0036932,websites,Tripoto,https://www.tripoto.com/new-delhi,Bahai,Baháʼí Faith,religion
+human_websites_003,M0036933,websites,Tripoto,https://www.tripoto.com/new-delhi,Bahai,Baháʼí Faith,religion
+human_websites_003,M0036934,websites,Tripoto,https://www.tripoto.com/new-delhi,Adib Roy,Adib Roy,person
+human_websites_003,M0036935,websites,Tripoto,https://www.tripoto.com/new-delhi,Humayun,Humayun,historical figure
+human_websites_003,M0036936,websites,Tripoto,https://www.tripoto.com/new-delhi,Humayun,Humayun,historical figure
+human_websites_003,M0036937,websites,Tripoto,https://www.tripoto.com/new-delhi,Tanay Kotecha,Tanay Kotecha,person
+human_websites_003,M0036938,websites,Tripoto,https://www.tripoto.com/new-delhi,Tanay Kotecha,Tanay Kotecha,person
+human_websites_003,M0036940,websites,Tripoto,https://www.tripoto.com/new-delhi,Vijay Verma,Vijay Verma,person
+human_websites_003,M0036941,websites,Tripoto,https://www.tripoto.com/new-delhi,David Green,David Green,person
+human_websites_003,M0036943,websites,Tripoto,https://www.tripoto.com/new-delhi,Ankur Dauneria,Ankur Dauneria,person
+human_websites_003,M0036945,websites,Tripoto,https://www.tripoto.com/new-delhi,Rupam Das,Rupam Das,person
+human_websites_003,M0036946,websites,Tripoto,https://www.tripoto.com/new-delhi,Brillist Design,Brillist Design,brand
+human_websites_003,M0036948,websites,Tripoto,https://www.tripoto.com/new-delhi,Jacek Blazejewski,Jacek Błażejewski,person
+human_websites_003,M0036951,websites,Tripoto,https://www.tripoto.com/new-delhi,Terry Bowker,Terry Bowker,person
+human_websites_003,M0036959,websites,Tripoto,https://www.tripoto.com/new-delhi,parathas,Paratha,food
+human_websites_003,M0036962,websites,Tripoto,https://www.tripoto.com/new-delhi,North Indian food,North Indian cuisine,food
+human_websites_004,M0036964,websites,Trip Advisor,https://www.tripadvisor.com/Tourism-g304551-New_Delhi_National_Capital_Territory_of_Delhi-Vacations.html,rickshaws,Rickshaw,transport service
+human_websites_004,M0036968,websites,Trip Advisor,https://www.tripadvisor.com/Tourism-g304551-New_Delhi_National_Capital_Territory_of_Delhi-Vacations.html,pashminas,Pashmina textiles,art form
+human_websites_004,M0036970,websites,Trip Advisor,https://www.tripadvisor.com/Tourism-g304551-New_Delhi_National_Capital_Territory_of_Delhi-Vacations.html,UNESCO,UNESCO,organization
+human_websites_004,M0036971,websites,Trip Advisor,https://www.tripadvisor.com/Tourism-g304551-New_Delhi_National_Capital_Territory_of_Delhi-Vacations.html,Humayun,Humayun,historical figure
+human_websites_004,M0036972,websites,Trip Advisor,https://www.tripadvisor.com/Tourism-g304551-New_Delhi_National_Capital_Territory_of_Delhi-Vacations.html,Humayun,Humayun,historical figure
+human_websites_004,M0036974,websites,Trip Advisor,https://www.tripadvisor.com/Tourism-g304551-New_Delhi_National_Capital_Territory_of_Delhi-Vacations.html,Welcomhotel By ITC Hotels,Welcomhotel by ITC Hotels,brand
+human_websites_004,M0036976,websites,Trip Advisor,https://www.tripadvisor.com/Tourism-g304551-New_Delhi_National_Capital_Territory_of_Delhi-Vacations.html,Sheraton New Delhi Hotel,Sheraton New Delhi Hotel,brand
+human_websites_004,M0036978,websites,Trip Advisor,https://www.tripadvisor.com/Tourism-g304551-New_Delhi_National_Capital_Territory_of_Delhi-Vacations.html,The Roseate,The Roseate,brand
+human_websites_004,M0036979,websites,Trip Advisor,https://www.tripadvisor.com/Tourism-g304551-New_Delhi_National_Capital_Territory_of_Delhi-Vacations.html,Thyme,Thyme,food
+human_websites_005,M0036981,websites,Britanica,https://www.britannica.com/place/New-Delhi,King George V of Britain,King George V,historical figure
+human_websites_005,M0036982,websites,Britanica,https://www.britannica.com/place/New-Delhi,New Delhi Municipal Council,New Delhi Municipal Council,organization
+human_websites_005,M0036983,websites,Britanica,https://www.britannica.com/place/New-Delhi,NDMC,New Delhi Municipal Council (NDMC),organization
+human_websites_005,M0036984,websites,Britanica,https://www.britannica.com/place/New-Delhi,Raja Dhilu,Raja Dhilu,historical figure
+human_websites_005,M0036987,websites,Britanica,https://www.britannica.com/place/New-Delhi,mango,Mango,food
+human_websites_005,M0037010,websites,Britanica,https://www.britannica.com/place/New-Delhi,Delhi Development Authority,Delhi Development Authority,government institution
+human_websites_005,M0037013,websites,Britanica,https://www.britannica.com/place/New-Delhi,DLF,DLF,organization
+human_websites_005,M0037014,websites,Britanica,https://www.britannica.com/place/New-Delhi,mohalla,Mohalla,cultural tradition
+human_websites_005,M0037015,websites,Britanica,https://www.britannica.com/place/New-Delhi,Hindu,Hinduism,religion
+human_websites_005,M0037016,websites,Britanica,https://www.britannica.com/place/New-Delhi,Sikh,Sikhism,religion
+human_websites_005,M0037017,websites,Britanica,https://www.britannica.com/place/New-Delhi,Muslim,Islam,religion
+human_websites_005,M0037019,websites,Britanica,https://www.britannica.com/place/New-Delhi,Bengali,Bengali,language
+human_websites_005,M0037020,websites,Britanica,https://www.britannica.com/place/New-Delhi,Punjabi,Punjabi,language
+human_websites_005,M0037021,websites,Britanica,https://www.britannica.com/place/New-Delhi,Hindu,Hinduism,religion
+human_websites_005,M0037022,websites,Britanica,https://www.britannica.com/place/New-Delhi,Islam,Islam,religion
+human_websites_005,M0037023,websites,Britanica,https://www.britannica.com/place/New-Delhi,Sikhs,Sikhism,religion
+human_websites_005,M0037024,websites,Britanica,https://www.britannica.com/place/New-Delhi,Jains,Jains,religion
+human_websites_005,M0037025,websites,Britanica,https://www.britannica.com/place/New-Delhi,Christians,Christianity,religion
+human_websites_005,M0037026,websites,Britanica,https://www.britannica.com/place/New-Delhi,Buddhists,Buddhists,religion
+human_websites_005,M0037034,websites,Britanica,https://www.britannica.com/place/New-Delhi,Maruti Udyog,Maruti Udyog,brand
+human_websites_005,M0037035,websites,Britanica,https://www.britannica.com/place/New-Delhi,Suzuki Motor Corporation,Suzuki Motor Corporation,organization
+human_websites_005,M0037036,websites,Britanica,https://www.britannica.com/place/New-Delhi,ivory carvings,Ivory carving,art form
+human_websites_005,M0037038,websites,Britanica,https://www.britannica.com/place/New-Delhi,engravings,Engraving,art form
+human_websites_005,M0037039,websites,Britanica,https://www.britannica.com/place/New-Delhi,sculpture,Sculpture,art form
+human_websites_005,M0037040,websites,Britanica,https://www.britannica.com/place/New-Delhi,miniature paintings,miniature painting,art form
+human_websites_005,M0037042,websites,Britanica,https://www.britannica.com/place/New-Delhi,gold and silver brocades,Gold and Silver Brocades,art form
+human_websites_005,M0037043,websites,Britanica,https://www.britannica.com/place/New-Delhi,embroidery,Embroidery,art form
+human_websites_005,M0037044,websites,Britanica,https://www.britannica.com/place/New-Delhi,metalwork,Metalwork,art form
+human_websites_005,M0037045,websites,Britanica,https://www.britannica.com/place/New-Delhi,Reserve Bank of India,Reserve Bank of India,organization
+human_websites_005,M0037046,websites,Britanica,https://www.britannica.com/place/New-Delhi,State Bank of India,State Bank of India,organization
+human_websites_005,M0037047,websites,Britanica,https://www.britannica.com/place/New-Delhi,Delhi Stock Exchange,Delhi Stock Exchange,organization
+human_websites_005,M0037050,websites,Britanica,https://www.britannica.com/place/New-Delhi,pedicabs,Pedicabs,transport service
+human_websites_005,M0037054,websites,Britanica,https://www.britannica.com/place/New-Delhi,Delhi Transport Corporation,Delhi Transport Corporation,organization
+human_websites_005,M0037055,websites,Britanica,https://www.britannica.com/place/New-Delhi,CNG,CNG,transport service
+human_websites_005,M0037058,websites,Britanica,https://www.britannica.com/place/New-Delhi,August 15,India's Independence Day,festival
+human_websites_005,M0037059,websites,Britanica,https://www.britannica.com/place/New-Delhi,Independence Day,Independence Day,festival
+human_websites_005,M0037063,websites,Britanica,https://www.britannica.com/place/New-Delhi,president of India,President of India,person
+human_websites_005,M0037065,websites,Britanica,https://www.britannica.com/place/New-Delhi,legislative assembly,Legislative Assembly,government institution
+human_websites_005,M0037067,websites,Britanica,https://www.britannica.com/place/New-Delhi,Town and Country Planning Organisation,Town and Country Planning Organisation,organization
+human_websites_005,M0037068,websites,Britanica,https://www.britannica.com/place/New-Delhi,Municipal Corporation of Delhi,Municipal Corporation of Delhi,organization
+human_websites_005,M0037069,websites,Britanica,https://www.britannica.com/place/New-Delhi,MCD,Municipal Corporation of Delhi,organization
+human_websites_005,M0037070,websites,Britanica,https://www.britannica.com/place/New-Delhi,New Delhi Municipal Council,New Delhi Municipal Council,organization
+human_websites_005,M0037071,websites,Britanica,https://www.britannica.com/place/New-Delhi,NDMC,New Delhi Municipal Council (NDMC),organization
+human_websites_005,M0037072,websites,Britanica,https://www.britannica.com/place/New-Delhi,Cantonment Board,Cantonment Board,organization
+human_websites_005,M0037073,websites,Britanica,https://www.britannica.com/place/New-Delhi,MCD,Municipal Corporation of Delhi,organization
+human_websites_005,M0037074,websites,Britanica,https://www.britannica.com/place/New-Delhi,NDMC,New Delhi Municipal Council (NDMC),organization
+human_websites_005,M0037075,websites,Britanica,https://www.britannica.com/place/New-Delhi,Cantonment Board,Cantonment Board,organization
+human_websites_005,M0037077,websites,Britanica,https://www.britannica.com/place/New-Delhi,birth and death registration,Birth and death registration,service
+human_websites_005,M0037078,websites,Britanica,https://www.britannica.com/place/New-Delhi,elementary education,Elementary education,educational institution
+human_websites_005,M0037080,websites,Britanica,https://www.britannica.com/place/New-Delhi,electricity,Electricity service,service
+human_websites_005,M0037082,websites,Britanica,https://www.britannica.com/place/New-Delhi,Delhi Jal Board,Delhi Jal Board,organization
+human_websites_005,M0037083,websites,Britanica,https://www.britannica.com/place/New-Delhi,Electricity,Electricity service,service
+human_websites_005,M0037084,websites,Britanica,https://www.britannica.com/place/New-Delhi,Delhi Fire Service,Delhi Fire Service,organization
+human_websites_005,M0037085,websites,Britanica,https://www.britannica.com/place/New-Delhi,Delhi Police,Delhi Police,organization
+human_websites_005,M0037088,websites,Britanica,https://www.britannica.com/place/New-Delhi,Ayurveda,Ayurveda,cultural practice
+human_websites_005,M0037112,websites,Britanica,https://www.britannica.com/place/New-Delhi,Architecture,Architecture,art form
+human_websites_005,M0037113,websites,Britanica,https://www.britannica.com/place/New-Delhi,Muslim,Islam,religion
+human_websites_005,M0037115,websites,Britanica,https://www.britannica.com/place/New-Delhi,Hindu,Hinduism,religion
+human_websites_005,M0037116,websites,Britanica,https://www.britannica.com/place/New-Delhi,Rajput,Rajput,religion
+human_websites_005,M0037117,websites,Britanica,https://www.britannica.com/place/New-Delhi,naturalistic motifs,Naturalistic Motifs,art form
+human_websites_005,M0037118,websites,Britanica,https://www.britannica.com/place/New-Delhi,Qurʾānic,Quranic,cultural tradition
+human_websites_005,M0037122,websites,Britanica,https://www.britannica.com/place/New-Delhi,Seljuq,Seljuq,cultural tradition
+human_websites_005,M0037123,websites,Britanica,https://www.britannica.com/place/New-Delhi,Turkish,Turkish,language
+human_websites_005,M0037124,websites,Britanica,https://www.britannica.com/place/New-Delhi,architecture,Architecture,art form
+human_websites_005,M0037127,websites,Britanica,https://www.britannica.com/place/New-Delhi,Khaljīs,Khalji dynasty,historical figure
+human_websites_005,M0037128,websites,Britanica,https://www.britannica.com/place/New-Delhi,Pashtun,Pashtun,language
+human_websites_005,M0037132,websites,Britanica,https://www.britannica.com/place/New-Delhi,arabesques,Arabesque,art form
+human_websites_005,M0037133,websites,Britanica,https://www.britannica.com/place/New-Delhi,Pashtun,Pashtun,language
+human_websites_005,M0037135,websites,Britanica,https://www.britannica.com/place/New-Delhi,Quwat-ul-Islam,Quwwat-ul-Islam,religion
+human_websites_005,M0037138,websites,Britanica,https://www.britannica.com/place/New-Delhi,Iltutmish,Iltutmish,historical figure
+human_websites_005,M0037139,websites,Britanica,https://www.britannica.com/place/New-Delhi,Pashtun,Pashtun,language
+human_websites_005,M0037142,websites,Britanica,https://www.britannica.com/place/New-Delhi,Mughal architecture,Mughal architecture,art form
+human_websites_005,M0037143,websites,Britanica,https://www.britannica.com/place/New-Delhi,Humāyūn,Humayun,historical figure
+human_websites_005,M0037146,websites,Britanica,https://www.britannica.com/place/New-Delhi,Indian architecture,Indian architecture,art form
+human_websites_005,M0037147,websites,Britanica,https://www.britannica.com/place/New-Delhi,Mughal architecture,Mughal architecture,art form
+human_websites_005,M0037150,websites,Britanica,https://www.britannica.com/place/New-Delhi,Mughal,Mughal,religion
+human_websites_005,M0037151,websites,Britanica,https://www.britannica.com/place/New-Delhi,Humāyūn,Humayun,historical figure
+human_websites_005,M0037152,websites,Britanica,https://www.britannica.com/place/New-Delhi,UNESCO,UNESCO,organization
+human_websites_005,M0037153,websites,Britanica,https://www.britannica.com/place/New-Delhi,Stepwells,stepwells,cultural tradition
+human_websites_005,M0037155,websites,Britanica,https://www.britannica.com/place/New-Delhi,baolis,Baoli,cultural tradition
+human_websites_005,M0037160,websites,Britanica,https://www.britannica.com/place/New-Delhi,Hindu,Hinduism,religion
+human_websites_005,M0037162,websites,Britanica,https://www.britannica.com/place/New-Delhi,stepwell,Stepwell,cultural practice
+human_websites_005,M0037166,websites,Britanica,https://www.britannica.com/place/New-Delhi,Mughal,Mughal,cultural tradition
+human_websites_005,M0037176,websites,Britanica,https://www.britannica.com/place/New-Delhi,Life Insurance Corporation of India,Life Insurance Corporation of India,organization
+human_websites_005,M0037180,websites,Britanica,https://www.britannica.com/place/New-Delhi,Indira Gandhi,Indira Gandhi,historical figure
+human_websites_005,M0037181,websites,Britanica,https://www.britannica.com/place/New-Delhi,Ministry of Culture,Ministry of Culture,government institution
+human_websites_005,M0037185,websites,Britanica,https://www.britannica.com/place/New-Delhi,metalwork,Metalwork,art form
+human_websites_005,M0037187,websites,Britanica,https://www.britannica.com/place/New-Delhi,crafts,Traditional Crafts,cultural practice
+human_websites_005,M0037192,websites,Britanica,https://www.britannica.com/place/New-Delhi,handicrafts,Handicrafts,cultural practice
+human_websites_005,M0037194,websites,Britanica,https://www.britannica.com/place/New-Delhi,Ashoka,Ashoka,historical figure
+human_websites_005,M0037195,websites,Britanica,https://www.britannica.com/place/New-Delhi,Mahatma Gandhi,Mahatma Gandhi,historical figure
+human_websites_005,M0037196,websites,Britanica,https://www.britannica.com/place/New-Delhi,Jawaharlal Nehru,Jawaharlal Nehru,historical figure
+human_websites_005,M0037197,websites,Britanica,https://www.britannica.com/place/New-Delhi,Lal Bahadur Shastri,Lal Bahadur Shastri,historical figure
+human_websites_005,M0037198,websites,Britanica,https://www.britannica.com/place/New-Delhi,Asian Games,Asian Games,festival
+human_websites_005,M0037200,websites,Britanica,https://www.britannica.com/place/New-Delhi,Doordarshan,Doordarshan,organization
+human_websites_005,M0037201,websites,Britanica,https://www.britannica.com/place/New-Delhi,All India Radio,All India Radio,organization
+human_websites_005,M0037202,websites,Britanica,https://www.britannica.com/place/New-Delhi,The Times of India,The Times of India,organization
+human_websites_005,M0037203,websites,Britanica,https://www.britannica.com/place/New-Delhi,Hindustan Times,Hindustan Times,organization
+human_websites_005,M0037204,websites,Britanica,https://www.britannica.com/place/New-Delhi,Mahabharata,Mahabharata,art form
+human_websites_005,M0037205,websites,Britanica,https://www.britannica.com/place/New-Delhi,Bharata,Bharata,historical figure
+human_websites_005,M0037206,websites,Britanica,https://www.britannica.com/place/New-Delhi,Raja Dhilu,Raja Dhilu,historical figure
+human_websites_005,M0037209,websites,Britanica,https://www.britannica.com/place/New-Delhi,Prithviraj III,Raja Dhilu,historical figure
+human_websites_005,M0037210,websites,Britanica,https://www.britannica.com/place/New-Delhi,Prithviraj III,Raja Dhilu,historical figure
+human_websites_005,M0037211,websites,Britanica,https://www.britannica.com/place/New-Delhi,Muslim,Islam,religion
+human_websites_005,M0037212,websites,Britanica,https://www.britannica.com/place/New-Delhi,Quṭb al-Dīn Aybak,Qutb al-Din Aibak,historical figure
+human_websites_006,M0037213,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,NDMC,New Delhi Municipal Council (NDMC),organization
+human_websites_006,M0037215,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,British Raj,British Raj,government institution
+human_websites_006,M0037219,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Government of India,Government of India,government institution
+human_websites_006,M0037220,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Ministry of Culture,Ministry of Culture,government institution
+human_websites_006,M0037224,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Lok Sabha,Lok Sabha,government institution
+human_websites_006,M0037225,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,House of the People,House of the People,government institution
+human_websites_006,M0037229,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Sh. J.K. Birla,Shri J. K. Birla,historical figure
+human_websites_006,M0037230,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Laxmi,Lakshmi,religion
+human_websites_006,M0037232,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Mahatma Gandhi,Mahatma Gandhi,historical figure
+human_websites_006,M0037235,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Ministry of Culture,Ministry of Culture,government institution
+human_websites_006,M0037236,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Government of India,Government of India,government institution
+human_websites_006,M0037238,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,democracy,Democracy,organization
+human_websites_006,M0037239,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,President,president,historical figure
+human_websites_006,M0037242,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Mughals,Mughals,historical figure
+human_websites_006,M0037243,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Persian,Persian,language
+human_websites_006,M0037244,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Persian,Persian,language
+human_websites_006,M0037245,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Charbagh,Charbagh,cultural tradition
+human_websites_006,M0037246,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,French,French,language
+human_websites_006,M0037247,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,British Army,British Army,organization
+human_websites_006,M0037249,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Prime Minister of India,Prime Minister of India,organization
+human_websites_006,M0037250,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Jawaharlal Nehru,Jawaharlal Nehru,historical figure
+human_websites_006,M0037251,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Robert Tor Russell,Robert Tor Russell,historical figure
+human_websites_006,M0037252,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,British Raj,British Raj,organization
+human_websites_006,M0037258,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,crafts,Traditional Crafts,cultural practice
+human_websites_006,M0037261,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Indian culture,Indian culture,cultural tradition
+human_websites_006,M0037262,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,handicrafts,Handicrafts,cultural practice
+human_websites_006,M0037264,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Indian culture,Indian culture,cultural tradition
+human_websites_006,M0037266,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Indian Railways,Indian Railways,transport service
+human_websites_006,M0037268,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Sikh,Sikhism,religion
+human_websites_006,M0037269,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Sikh,Sikhism,religion
+human_websites_006,M0037270,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Sikh,Sikhism,religion
+human_websites_006,M0037271,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Guru Har Krishan,Guru Har Krishan,historical figure
+human_websites_006,M0037272,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Sikh,Sikhism,religion
+human_websites_006,M0037273,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Sardar Bhagel Singh,Sardar Bhagel Singh,historical figure
+human_websites_006,M0037274,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Sikh,Sikhism,religion
+human_websites_006,M0037276,websites,New Delhi Municipal Council,https://www.ndmc.gov.in/ndmc/tourist_locations.aspx,Shah Alam II,Shah Alam II,historical figure
+human_websites_007,M0037284,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,President,president,historical figure
+human_websites_007,M0037297,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,Indian art forms,Indian art forms,art form
+human_websites_007,M0037299,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,Afghan Wars,Afghan Wars,transport service
+human_websites_007,M0037300,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,Late Pt. Jawahar Lal Nehru,Jawaharlal Nehru,historical figure
+human_websites_007,M0037301,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,local bus,Local Bus Service,transport service
+human_websites_007,M0037303,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,Indira Gandhi,Indira Gandhi,historical figure
+human_websites_007,M0037304,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,local bus,Local Bus Service,transport service
+human_websites_007,M0037310,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,cycle-rickshaw,Cycle Rickshaw,transport service
+human_websites_007,M0037312,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,Mughal,Mughal,historical figure
+human_websites_007,M0037314,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,Chaat,Chaat,food
+human_websites_007,M0037315,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,Chholey Bhature,Chole Bhature,food
+human_websites_007,M0037316,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,Parantha,Parantha,food
+human_websites_007,M0037317,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,Paranthas,Paratha,food
+human_websites_007,M0037318,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,lassi,Lassi,food
+human_websites_007,M0037319,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,Jalebis,Jalebi,food
+human_websites_007,M0037320,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,Sohan Halwa,Sohan halwa,food
+human_websites_007,M0037321,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,Pinni,Pinni,food
+human_websites_007,M0037323,websites,Delhi TourismDelhi,https://delhitourism.gov.in/itinerary/one_day_itinerary.html,Sikh,Sikhism,religion
+human_websites_008,M0037332,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,India’s railways,Indian Railways,transport service
+human_websites_008,M0037341,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,UNESCO World Heritage,UNESCO World Heritage,organization
+human_websites_008,M0037343,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,Arabic,Arabic,language
+human_websites_008,M0037347,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,UNESCO,UNESCO,organization
+human_websites_008,M0037349,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,Shah Jahan,Shah Jahan,historical figure
+human_websites_008,M0037350,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,India’s Prime Minister,Office of the Prime Minister of India,organization
+human_websites_008,M0037351,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,Independence Day,Independence Day,festival
+human_websites_008,M0037355,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,Viking Gaming Zone,Viking Gaming Zone,organization
+human_websites_008,M0037360,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,air hockey,Air hockey,sport
+human_websites_008,M0037361,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,bowling,bowling,sport
+human_websites_008,M0037362,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,cricket,Cricket,sport
+human_websites_008,M0037372,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,President of India,President of India,government institution
+human_websites_008,M0037373,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,Sir Edwin Lutyens,Edwin Lutyens,historical figure
+human_websites_008,M0037383,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,acrylic painting,Acrylic painting,art form
+human_websites_008,M0037384,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,axe throwing,Axe throwing,sport
+human_websites_008,M0037390,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,Bowling,bowling,sport
+human_websites_008,M0037391,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,9D Movie,9D movie,art form
+human_websites_008,M0037392,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,bowling,bowling,sport
+human_websites_008,M0037393,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,9D movies,9D movie,art form
+human_websites_008,M0037395,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,MyDay MyWay,Myday Myway,organization
+human_websites_008,M0037396,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,MyDay MyWay,Myday Myway,organization
+human_websites_008,M0037397,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,MyDay MyWay,Myday Myway,brand
+human_websites_008,M0037398,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,MyDay MyWay,Myday Myway,brand
+human_websites_008,M0037403,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,Bowling,bowling,sport
+human_websites_008,M0037404,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,Cricket,Cricket,sport
+human_websites_008,M0037406,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,bowling,bowling,sport
+human_websites_008,M0037407,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,cricket,Cricket,sport
+human_websites_008,M0037413,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,wall climbing,Wall climbing,sport
+human_websites_008,M0037414,websites,ActivityKidz,https://activitykidz.com/blogs/the-best-of-delhi-ncr/the-best-places-to-take-your-kids-in-delhi,rock climbing,rock climbing,sport
+human_websites_009,M0037417,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Sufi,Sufi tradition,religion
+human_websites_009,M0037418,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Hazrat Nizam-ud-Din Auliya,Hazrat Nizam-ud-din Auliya,historical figure
+human_websites_009,M0037419,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Amir Khusrau,Amir Khusrau,historical figure
+human_websites_009,M0037421,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Emperor Shah Jahan,Emperor Shah Jahan,historical figure
+human_websites_009,M0037422,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Hazrat Nizam-ud-Din Auliya,Hazrat Nizam-ud-din Auliya,historical figure
+human_websites_009,M0037423,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Amir Khusrau,Amir Khusrau,historical figure
+human_websites_009,M0037425,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,mid day prayers,midday prayer,religious ritual
+human_websites_009,M0037426,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Shah Jahan,Shah Jahan,historical figure
+human_websites_009,M0037429,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Lakkhi Banjara,Lakkhi Banjara,historical figure
+human_websites_009,M0037430,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,last rites,Last rites,religious ritual
+human_websites_009,M0037431,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Sikh,Sikhism,religion
+human_websites_009,M0037432,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Guru Tegh Bahadurji,Guru Tegh Bahadur,historical figure
+human_websites_009,M0037433,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Sikh,Sikhism,religion
+human_websites_009,M0037434,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Edwin Lutyens,Edwin Lutyens,historical figure
+human_websites_009,M0037435,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Sikh,Sikhism,religion
+human_websites_009,M0037436,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Sikh,Sikhism,religion
+human_websites_009,M0037437,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Guru Tegh Bahadur,Guru Tegh Bahadur,historical figure
+human_websites_009,M0037438,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Aurangzeb,Aurangzeb,historical figure
+human_websites_009,M0037439,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Islam,Islam,religion
+human_websites_009,M0037440,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,BAHA'I,Baháʼí Faith,religion
+human_websites_009,M0037441,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Baha'i,Baháʼí Faith,religion
+human_websites_009,M0037442,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Fariburz Sabha,Fariburz Sabha,historical figure
+human_websites_009,M0037443,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Hinduism,Hinduism,religion
+human_websites_009,M0037444,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Buddhism,Buddhism,religion
+human_websites_009,M0037445,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Jainism,Jainism,religion
+human_websites_009,M0037446,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Islam,Islam,religion
+human_websites_009,M0037449,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,G. D. Birla,G. D. Birla,person
+human_websites_009,M0037450,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Laxmi,Lakshmi,historical figure
+human_websites_009,M0037452,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,MahatmaGandhi,Mahatma Gandhi,historical figure
+human_websites_009,M0037456,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Mirza Raja Jai Singh,Mirza Raja Jai Singh,historical figure
+human_websites_009,M0037457,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,sikhs,Sikhism,religion
+human_websites_009,M0037458,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Guru Harkrishan Dev,Guru Harkrishan Dev,historical figure
+human_websites_009,M0037459,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,sikhs,Sikhism,religion
+human_websites_009,M0037461,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Guru Harkrishan Dev,Guru Harkrishan Dev,historical figure
+human_websites_009,M0037464,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,faith healing,Faith healing,religious ritual
+human_websites_009,M0037465,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,sikh,Sikhism,religion
+human_websites_009,M0037468,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Hare Krishna,Hare Krishna,religion
+human_websites_009,M0037471,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Hare Krishna,Hare Krishna,religion
+human_websites_009,M0037474,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Radha & Krishna,Radha and Krishna,religion
+human_websites_009,M0037475,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,vegetarian food,Vegetarian food,food
+human_websites_009,M0037479,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,James Skinner,James Skinner,historical figure
+human_websites_009,M0037481,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Brunelleschi,Filippo Brunelleschi,historical figure
+human_websites_009,M0037482,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Christianity,Christianity,religion
+human_websites_009,M0037483,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Walter George,Walter George,historical figure
+human_websites_009,M0037484,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,father Luke,Father Luke Vannucci,person
+human_websites_009,M0037485,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Henry Medd,Henry Medd,person
+human_websites_009,M0037486,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Father Luke,Father Luke Vannucci,person
+human_websites_009,M0037489,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Christmas,Christmas,festival
+human_websites_009,M0037491,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,BUDDHIST,Buddhism,religion
+human_websites_009,M0037492,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Mahatma Gandhi,Mahatma Gandhi,historical figure
+human_websites_009,M0037493,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Maharaja Jai Singh,Maharaja Jai Singh,historical figure
+human_websites_009,M0037494,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,mela,Mela,religious ritual
+human_websites_009,M0037497,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Hindu,Hinduism,religion
+human_websites_009,M0037499,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Saint Baba Nagpal,Baba Nagpal,historical figure
+human_websites_009,M0037500,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Hindu,Hinduism,religion
+human_websites_009,M0037501,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Dushehra,Dussehra,festival
+human_websites_009,M0037503,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,music,Music,art form
+human_websites_009,M0037505,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Henry Medd,Henry Medd,person
+human_websites_009,M0037506,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,lord Irwin,Lord Irwin,historical figure
+human_websites_009,M0037508,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Church,Church,organization
+human_websites_009,M0037512,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Ramakrishna Movement,Ramakrishna Movement,organization
+human_websites_009,M0037513,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Vedanta Movement,Vedanta movement,organization
+human_websites_009,M0037514,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Ramakrishna,Ramakrishna,historical figure
+human_websites_009,M0037515,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Vivekananda,Swami Vivekananda,historical figure
+human_websites_009,M0037516,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,karma yoga,Karma yoga,religious ritual
+human_websites_009,M0037518,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Jain,Jainism,religion
+human_websites_009,M0037519,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Jain,Jainism,religion
+human_websites_009,M0037521,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Jain,Jainism,religion
+human_websites_009,M0037527,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Mandalam,Mandalam,festival
+human_websites_009,M0037528,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Makara vilakku,Makara Vilakku,festival
+human_websites_009,M0037530,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Lord Ayappa,Lord Ayyappa,historical figure
+human_websites_009,M0037531,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Lord Ayyappa,Lord Ayyappa,historical figure
+human_websites_009,M0037532,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,vedic,Vedic tradition,religion
+human_websites_009,M0037533,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Tat Tvam Asi,Tat Tvam Asi,language
+human_websites_009,M0037534,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Swamiye Saranam Ayyappa,Swamiye Saranam Ayyappa,historical figure
+human_websites_009,M0037536,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Mandalam,Mandalam,festival
+human_websites_009,M0037537,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Makavilakku,Makara Vilakku,festival
+human_websites_009,M0037540,websites,Delhi Tourism ,https://delhitourism.gov.in/tourist_place/spritual_delhi.html,Mandalam,Mandalam,festival
+human_websites_010,M0037547,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,The Open Travel Guide Team,The Open Travel Guide Team,organization
+human_websites_010,M0037549,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,PCO,Public Call Office (PCO),brand
+human_websites_010,M0037551,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,UNESCO World Heritage,UNESCO World Heritage,organization
+human_websites_010,M0037553,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,beer,Beer,food
+human_websites_010,M0037554,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,cocktail,Cocktail,food
+human_websites_010,M0037556,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,Republic Day,Republic Day,festival
+human_websites_010,M0037557,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,Independence Day,Independence Day,festival
+human_websites_010,M0037558,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,Gandhi Jayanti,Gandhi Jayanti,festival
+human_websites_010,M0037561,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,Beer,Beer,food
+human_websites_010,M0037562,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,beer,Beer,food
+human_websites_010,M0037563,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,wine,Wine,food
+human_websites_010,M0037571,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,classic cocktails,Classic cocktails,food
+human_websites_010,M0037573,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,"India
+
+Bar",India Bar,organization
+human_websites_010,M0037574,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,jazz,Jazz,art form
+human_websites_010,M0037575,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,jazz,Jazz,art form
+human_websites_010,M0037576,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,fusion,Fusion,art form
+human_websites_010,M0037577,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,jazz,Jazz,art form
+human_websites_010,M0037578,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,blues,Blues,art form
+human_websites_010,M0037579,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,world music,World music,art form
+human_websites_010,M0037582,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,reggae,Reggae,art form
+human_websites_010,M0037583,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,dub,Dub,art form
+human_websites_010,M0037584,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,reggae,Reggae,art form
+human_websites_010,M0037585,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,dub,Dub,art form
+human_websites_010,M0037586,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,dancehall,dancehall,art form
+human_websites_010,M0037587,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,"India
+
+Bar
+Hauz Khas Social",India Bar Hauz Khas Social,organization
+human_websites_010,M0037588,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,long island iced teas,Long Island iced tea,food
+human_websites_010,M0037591,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,stand-up comedy,Stand-up comedy,art form
+human_websites_010,M0037593,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,wheat beers,Wheat beer,brand
+human_websites_010,M0037594,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,Thai,Thai,language
+human_websites_010,M0037596,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,Southeast Asian food,Southeast Asian food,food
+human_websites_010,M0037600,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,LGBTQ+,LGBTQ+,cultural tradition
+human_websites_010,M0037603,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,Bollywood,Bollywood,cultural tradition
+human_websites_010,M0037607,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,hip-hop,Hip-hop,art form
+human_websites_010,M0037608,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,English,English,language
+human_websites_010,M0037609,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,Hindi,Hindi,language
+human_websites_010,M0037612,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,Classical music,Classical music,art form
+human_websites_010,M0037613,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,dance,Dance,art form
+human_websites_010,M0037615,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,kathak,Kathak,art form
+human_websites_010,M0037616,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,bharatanatyam,Bharatanatyam,cultural practice
+human_websites_010,M0037620,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,Mughal,Mughal,historical figure
+human_websites_010,M0037621,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,Hindi,Hindi,language
+human_websites_010,M0037622,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,English,English,language
+human_websites_010,M0037623,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,Hindi,Hindi,language
+human_websites_010,M0037624,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,musicals,Musicals,art form
+human_websites_010,M0037625,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,Hindi,Hindi,language
+human_websites_010,M0037626,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,musicals,Musicals,art form
+human_websites_010,M0037627,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,theatre,theatre,art form
+human_websites_010,M0037628,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,Uber,Uber,transport service
+human_websites_010,M0037629,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,Ola,Ola,transport service
+human_websites_010,M0037633,websites,Open Travel Guide,https://opentravelguide.com/india/delhi/delhi/nightlife/,PCO,Public Call Office (PCO),brand
+human_websites_012,M0037638,websites,HalalZilla,https://www.halalzilla.com/top-10-things-to-do-in-delhi-for-muslim-travelers/21776,Shah Jahan,Shah Jahan,historical figure
+human_websites_012,M0037641,websites,HalalZilla,https://www.halalzilla.com/top-10-things-to-do-in-delhi-for-muslim-travelers/21776,Persian-style,Persian-style,religion
+human_websites_012,M0037642,websites,HalalZilla,https://www.halalzilla.com/top-10-things-to-do-in-delhi-for-muslim-travelers/21776,Sufi,Sufi tradition,religion
+human_websites_012,M0037645,websites,HalalZilla,https://www.halalzilla.com/top-10-things-to-do-in-delhi-for-muslim-travelers/21776,spiritual reflection,Spiritual Reflection,religious ritual
+human_websites_012,M0037646,websites,HalalZilla,https://www.halalzilla.com/top-10-things-to-do-in-delhi-for-muslim-travelers/21776,blessings,blessings,religious ritual
+human_websites_012,M0037647,websites,HalalZilla,https://www.halalzilla.com/top-10-things-to-do-in-delhi-for-muslim-travelers/21776,Thursday evening Qawwali performances,Thursday Qawwali,festival
+human_websites_012,M0037648,websites,HalalZilla,https://www.halalzilla.com/top-10-things-to-do-in-delhi-for-muslim-travelers/21776,Mughlai,Mughlai,religion
+human_websites_012,M0037650,websites,HalalZilla,https://www.halalzilla.com/top-10-things-to-do-in-delhi-for-muslim-travelers/21776,mutton korma,mutton korma,food
+human_websites_012,M0037653,websites,HalalZilla,https://www.halalzilla.com/top-10-things-to-do-in-delhi-for-muslim-travelers/21776,shahi tukda,Shahi Tukda,food
+human_websites_012,M0037655,websites,HalalZilla,https://www.halalzilla.com/top-10-things-to-do-in-delhi-for-muslim-travelers/21776,Bahá'í,Baháʼí Faith,religion
+human_websites_012,M0037656,websites,HalalZilla,https://www.halalzilla.com/top-10-things-to-do-in-delhi-for-muslim-travelers/21776,dried fruits,Dried fruits,food
+human_websites_012,M0037659,websites,HalalZilla,https://www.halalzilla.com/top-10-things-to-do-in-delhi-for-muslim-travelers/21776,jalebi,Jalebi,food
+human_websites_012,M0037664,websites,HalalZilla,https://www.halalzilla.com/top-10-things-to-do-in-delhi-for-muslim-travelers/21776,handicrafts,Handicrafts,cultural practice
+human_websites_012,M0037668,websites,HalalZilla,https://www.halalzilla.com/top-10-things-to-do-in-delhi-for-muslim-travelers/21776,prayer beads,Prayer beads,art form
+human_reddit_001,M0037675,reddit,r/india,https://www.reddit.com/r/india/comments/ylbq9e/one_day_in_new_delhi_what_is_a_must_to_visit/,Punjabi,Punjabi,language
+human_reddit_001,M0037677,reddit,r/india,https://www.reddit.com/r/india/comments/ylbq9e/one_day_in_new_delhi_what_is_a_must_to_visit/,MOMOS,Momos,brand
+human_reddit_002,M0037691,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1w9rxlc/what_are_some_of_the_places_that_are_your_spots/?utm_source=chatgpt.com,Biryanikaghulam,Biryani Ka Ghulam,food
+human_reddit_002,M0037692,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1w9rxlc/what_are_some_of_the_places_that_are_your_spots/?utm_source=chatgpt.com,biryanikaghulam,Biryani Ka Ghulam,food
+human_reddit_002,M0037693,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1w9rxlc/what_are_some_of_the_places_that_are_your_spots/?utm_source=chatgpt.com,shinigamiishere_16,shinigamiishere_16,person
+human_reddit_002,M0037695,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1w9rxlc/what_are_some_of_the_places_that_are_your_spots/?utm_source=chatgpt.com,shinigamiishere_16,shinigamiishere_16,person
+human_reddit_002,M0037714,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1w9rxlc/what_are_some_of_the_places_that_are_your_spots/?utm_source=chatgpt.com,Korean,Korean,language
+human_reddit_002,M0037715,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1w9rxlc/what_are_some_of_the_places_that_are_your_spots/?utm_source=chatgpt.com,K-dramas,K-drama,art form
+human_reddit_002,M0037716,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1w9rxlc/what_are_some_of_the_places_that_are_your_spots/?utm_source=chatgpt.com,Nepali,Nepali,language
+human_reddit_002,M0037717,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1w9rxlc/what_are_some_of_the_places_that_are_your_spots/?utm_source=chatgpt.com,Indo-Chinese food,Indo-Chinese cuisine,food
+human_reddit_002,M0037718,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1w9rxlc/what_are_some_of_the_places_that_are_your_spots/?utm_source=chatgpt.com,shinigamiishere_16,shinigamiishere_16,person
+human_reddit_002,M0037719,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1w9rxlc/what_are_some_of_the_places_that_are_your_spots/?utm_source=chatgpt.com,dubeat,DU Beat,brand
+human_reddit_002,M0037721,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1w9rxlc/what_are_some_of_the_places_that_are_your_spots/?utm_source=chatgpt.com,momos,Momos,food
+human_reddit_002,M0037722,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1w9rxlc/what_are_some_of_the_places_that_are_your_spots/?utm_source=chatgpt.com,peanut chutney,Peanut chutney,food
+human_reddit_002,M0037723,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1w9rxlc/what_are_some_of_the_places_that_are_your_spots/?utm_source=chatgpt.com,samosas,Samosa,food
+human_reddit_002,M0037724,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1w9rxlc/what_are_some_of_the_places_that_are_your_spots/?utm_source=chatgpt.com,red and green chutney,Red and Green Chutney,food
+human_reddit_002,M0037733,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1w9rxlc/what_are_some_of_the_places_that_are_your_spots/?utm_source=chatgpt.com,Delhi Public Library,Delhi Public Library,educational institution
+human_reddit_003,M0037736,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1mccx86/what_are_some_underrated_food_joints_in_delhi/?utm_source=chatgpt.com,dahi ke sholey,Dahi Ke Sholay,food
+human_reddit_003,M0037739,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1mccx86/what_are_some_underrated_food_joints_in_delhi/?utm_source=chatgpt.com,dahi ke sholey,Dahi Ke Sholay,food
+human_reddit_003,M0037740,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1mccx86/what_are_some_underrated_food_joints_in_delhi/?utm_source=chatgpt.com,dahi,Dahi,food
+human_reddit_003,M0037741,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1mccx86/what_are_some_underrated_food_joints_in_delhi/?utm_source=chatgpt.com,Dahi,Dahi,food
+human_reddit_003,M0037742,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1mccx86/what_are_some_underrated_food_joints_in_delhi/?utm_source=chatgpt.com,curd,Curd,food
+human_reddit_003,M0037744,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1mccx86/what_are_some_underrated_food_joints_in_delhi/?utm_source=chatgpt.com,Hunger Strike,Hunger strike,festival
+human_reddit_003,M0037753,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1mccx86/what_are_some_underrated_food_joints_in_delhi/?utm_source=chatgpt.com,Paneer momos,Paneer momos,food
+human_reddit_003,M0037754,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1mccx86/what_are_some_underrated_food_joints_in_delhi/?utm_source=chatgpt.com,Dolma Aunty,Dolma Aunty,person
+human_reddit_003,M0037755,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1mccx86/what_are_some_underrated_food_joints_in_delhi/?utm_source=chatgpt.com,Dolma Aunty,Dolma Aunty,person
+human_reddit_003,M0037756,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1mccx86/what_are_some_underrated_food_joints_in_delhi/?utm_source=chatgpt.com,momos,Momos,food
+human_reddit_003,M0037758,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1mccx86/what_are_some_underrated_food_joints_in_delhi/?utm_source=chatgpt.com,paneer momos,Paneer momos,food
+human_reddit_003,M0037759,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1mccx86/what_are_some_underrated_food_joints_in_delhi/?utm_source=chatgpt.com,Hunger Strike,Hunger strike,festival
+human_reddit_003,M0037760,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1mccx86/what_are_some_underrated_food_joints_in_delhi/?utm_source=chatgpt.com,momos,Momos,religious ritual
+human_reddit_003,M0037764,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/1mccx86/what_are_some_underrated_food_joints_in_delhi/?utm_source=chatgpt.com,momos,Momos,religious ritual
+human_reddit_004,M0037765,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/18ztl6i/deleted_by_user/,English,English,language
+human_reddit_004,M0037773,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/18ztl6i/deleted_by_user/,bowling,bowling,sport
+human_reddit_004,M0037774,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/18ztl6i/deleted_by_user/,horse riding,Horse riding,sport
+human_reddit_004,M0037776,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/18ztl6i/deleted_by_user/,English,English,language
+human_reddit_005,M0037781,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/18jlib4/youthful_places_to_hang_out/,English,English,language
+human_reddit_005,M0037786,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/18jlib4/youthful_places_to_hang_out/,ghuguni,Ghuguni,food
+human_reddit_005,M0037787,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/18jlib4/youthful_places_to_hang_out/,bara,Bara,food
+human_reddit_005,M0037788,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/18jlib4/youthful_places_to_hang_out/,singada,Singada,food
+human_reddit_005,M0037795,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/18jlib4/youthful_places_to_hang_out/,dream-pop,Dream pop,art form
+human_reddit_005,M0037798,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/18jlib4/youthful_places_to_hang_out/,Dream pop,Dream pop,art form
+human_reddit_005,M0037805,reddit,r/delhi,https://www.reddit.com/r/delhi/comments/18jlib4/youthful_places_to_hang_out/,Humayun,Humayun,historical figure
+human_reddit_006,M0037811,reddit,r/newdelhi,https://www.reddit.com/r/NewDelhi/comments/1xfpiy4/places_to_go_alone_budget_friendly_in_delhi/,Reddit,Reddit,organization
+human_reddit_006,M0037813,reddit,r/newdelhi,https://www.reddit.com/r/NewDelhi/comments/1xfpiy4/places_to_go_alone_budget_friendly_in_delhi/,English,English,language
+human_reddit_006,M0037819,reddit,r/newdelhi,https://www.reddit.com/r/NewDelhi/comments/1xfpiy4/places_to_go_alone_budget_friendly_in_delhi/,music,Music,art form
+human_reddit_006,M0037821,reddit,r/newdelhi,https://www.reddit.com/r/NewDelhi/comments/1xfpiy4/places_to_go_alone_budget_friendly_in_delhi/,music,Music,art form
+human_reddit_006,M0037823,reddit,r/newdelhi,https://www.reddit.com/r/NewDelhi/comments/1xfpiy4/places_to_go_alone_budget_friendly_in_delhi/,hip-hop,Hip-hop,art form
+human_reddit_006,M0037829,reddit,r/newdelhi,https://www.reddit.com/r/NewDelhi/comments/1xfpiy4/places_to_go_alone_budget_friendly_in_delhi/,photography,Photography,art form
+human_reddit_006,M0037832,reddit,r/newdelhi,https://www.reddit.com/r/NewDelhi/comments/1xfpiy4/places_to_go_alone_budget_friendly_in_delhi/,photography,Photography,art form
+human_reddit_006,M0037834,reddit,r/newdelhi,https://www.reddit.com/r/NewDelhi/comments/1xfpiy4/places_to_go_alone_budget_friendly_in_delhi/,Fujifilm,Fujifilm,brand
+human_reddit_006,M0037835,reddit,r/newdelhi,https://www.reddit.com/r/NewDelhi/comments/1xfpiy4/places_to_go_alone_budget_friendly_in_delhi/,photography,Photography,art form
+human_reddit_006,M0037836,reddit,r/newdelhi,https://www.reddit.com/r/NewDelhi/comments/1xfpiy4/places_to_go_alone_budget_friendly_in_delhi/,WhatsApp,WhatsApp,brand
+human_reddit_007,M0037840,reddit,r/newdelhi,https://www.reddit.com/r/NewDelhi/comments/1ve7xms/21f_here_what_are_some_good_places_in_delhi/,English,English,language
+human_reddit_007,M0037842,reddit,r/newdelhi,https://www.reddit.com/r/NewDelhi/comments/1ve7xms/21f_here_what_are_some_good_places_in_delhi/,Humayun,Humayun,historical figure
+human_reddit_007,M0037845,reddit,r/newdelhi,https://www.reddit.com/r/NewDelhi/comments/1ve7xms/21f_here_what_are_some_good_places_in_delhi/,Humayun,Humayun,historical figure
+human_reddit_007,M0037849,reddit,r/newdelhi,https://www.reddit.com/r/NewDelhi/comments/1ve7xms/21f_here_what_are_some_good_places_in_delhi/,WhisperingWolf07,whisperingwolf07,person
+human_reddit_007,M0037855,reddit,r/newdelhi,https://www.reddit.com/r/NewDelhi/comments/1ve7xms/21f_here_what_are_some_good_places_in_delhi/,coffee,Coffee,food
+human_reddit_007,M0037857,reddit,r/newdelhi,https://www.reddit.com/r/NewDelhi/comments/1ve7xms/21f_here_what_are_some_good_places_in_delhi/,Bakebook,Bakebook,brand
+human_reddit_008,M0037870,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Hindustani,Hindustani,language
+human_reddit_008,M0037871,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Hindi,Hindi,language
+human_reddit_008,M0037872,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Urdu,Urdu,language
+human_reddit_008,M0037873,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Panjabi,Punjabi,language
+human_reddit_008,M0037874,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Haryanvi,Haryanvi,language
+human_reddit_008,M0037875,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Bengali,Bengali,language
+human_reddit_008,M0037876,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Malayalam,Malayalam,language
+human_reddit_008,M0037877,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,English,English,language
+human_reddit_008,M0037878,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Muslims,Muslims,religion
+human_reddit_008,M0037880,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,watermelon,Watermelon,food
+human_reddit_008,M0037882,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,crushed ice candies,ice candy,food
+human_reddit_008,M0037886,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,central (federal) government,Central (Federal) Government,government institution
+human_reddit_008,M0037896,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Bumble,Bumble,brand
+human_reddit_008,M0037897,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Hinge,Hinge,brand
+human_reddit_008,M0037898,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,police,Police,organization
+human_reddit_008,M0037902,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,police,Police,organization
+human_reddit_008,M0037909,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Mall culture,Mall culture,cultural practice
+human_reddit_008,M0037910,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Tennis,Tennis,sport
+human_reddit_008,M0037911,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Pickleball,Pickleball,sport
+human_reddit_008,M0037912,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Swimming,Swimming,sport
+human_reddit_008,M0037915,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Bowling,bowling,sport
+human_reddit_008,M0037916,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Ice Skating,Ice skating,sport
+human_reddit_008,M0037918,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,inter city trains,Intercity trains,transport service
+human_reddit_008,M0037923,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,AC buses,Air-conditioned bus service,transport service
+human_reddit_008,M0037924,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,domestic flights,Domestic flights,transport service
+human_reddit_008,M0037925,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Uber,Uber,brand
+human_reddit_008,M0037926,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,auto rickshaw,Auto-rickshaw,transport service
+human_reddit_008,M0037929,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,inter city trains,Intercity trains,transport service
+human_reddit_008,M0037932,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,Muslims,Muslims,religion
+human_reddit_008,M0037934,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,BJP,Bharatiya Janata Party,organization
+human_reddit_008,M0037951,reddit,r/howislivingthere,https://www.reddit.com/r/howislivingthere/comments/1sreu4e/born_and_raised_in_new_delhi_the_capital_of_india/,BJP,Bharatiya Janata Party,organization
