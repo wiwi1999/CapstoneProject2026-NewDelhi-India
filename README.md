@@ -172,8 +172,6 @@ The repository contains **230 figures and 213 corresponding CSV files**, includi
         │   ├── jaccard_index/
         │   └── cosine_similarity/
         └── human_human/
-            ├── jaccard_index/
-            └── cosine_similarity/
 ```
 
 ### Data dictionary
