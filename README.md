@@ -162,18 +162,7 @@ The workflow has five main steps:
         │   └── cosine_similarity/
         └── human_human/
 ```
-
-- `data/`: Source descriptions and final processed datasets, provided separately for LLM-generated and human-written descriptions.
-  - `descriptions/`: Raw and cleaned descriptions, including normalized entity lists.
-  - `place_names/`: Extracted and normalized geographic entities, including coordinates.
-  - `named_entities/`: Extracted and normalized non-geographic entities.
-- `results/`: Figures and corresponding CSV files.
-  - `spatial_signature/`: KDE maps and place mention frequency tables for different LLM configurations, perspectives and human sources.
-  - `semantic_signature/`: Jaccard and cosine similarity analyses across perspectives, model configurations and human sources, including comparisons between LLM-generated and human-written descriptions.
-
-Intermediate preprocessing files are not included.
-
-The repository contains source descriptions, final processed datasets and analysis results. Intermediate preprocessing files are not included.
+ Intermediate preprocessing files are not included.
 
 ## 7. License
 
