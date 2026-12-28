@@ -106,12 +106,6 @@ The workflow consists of five main steps:
 | Jaccard similarity | Overlap between sets of unique normalized place names or named entities |
 | Cosine similarity | Similarity between 3,072-dimensional text embeddings generated with `text-embedding-3-large` |
 
-For cosine similarity, texts exceeding 8,000 tokens are split into chunks, averaged using token-count weights and normalized again. Human descriptions are aggregated by source.
-
-LLM–LLM cosine similarities are averaged across 10 distinct repetition pairs for diagonal cells and 25 comparisons for off-diagonal cells. LLM–human similarities are averaged across five repetitions.
-
-For LLM–LLM Jaccard comparisons, pairs involving empty entity sets are excluded from the mean.
-
 ## 5. Results
 
 The repository contains **230 figures and 213 corresponding CSV files**, including KDE maps, similarity heatmaps, frequency tables and similarity matrices.
