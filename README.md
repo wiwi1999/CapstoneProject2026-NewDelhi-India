@@ -187,11 +187,30 @@ Description and mention datasets can be linked using `description_id`.
 The repository contains source descriptions, final processed datasets and analysis results. Intermediate preprocessing files are not included.
 
 The results describe textual representations of urban space, not observed activity or factual accuracy.
+## 7. References, Data Sources and Tools
 
-## 7. References
+### References
 
-Government of NCT of Delhi. (2024). *[Economic Survey of Delhi 2023–24](https://delhiplanning.delhi.gov.in/sites/default/files/Planning/important-news/economic_survey_of_delhi_2023-24_english.pdf).*
+- Government of NCT of Delhi. (2024). *[Economic Survey of Delhi 2023–24](https://delhiplanning.delhi.gov.in/sites/default/files/Planning/important-news/economic_survey_of_delhi_2023-24_english.pdf).*
 
-Karimi, M., Janowicz, K., Abbasi, O. R., Huang, Y., Liu, Z., Wang, S., Süß, A., & Fortacz-Lazan, A. (2026). *[Whose City Is It? Perspective-Dependent Urban Representations in Foundation Models](https://fm4urban.github.io/papers/607.pdf).* 1st Workshop on Foundation Models for Urban Analytics and Intelligence (FM4Urban 2026), ECML PKDD 2026.
+- Karimi, M., Janowicz, K., Abbasi, O. R., Huang, Y., Liu, Z., Wang, S., Süß, A., & Fortacz-Lazan, A. (2026). *[Whose City Is It? Perspective-Dependent Urban Representations in Foundation Models](https://fm4urban.github.io/papers/607.pdf).* 1st Workshop on Foundation Models for Urban Analytics and Intelligence (FM4Urban 2026), ECML PKDD 2026.
 
-Superb_Sweet_6098. (2026, July 15). [City of extremes! If you know you know](https://www.reddit.com/r/NewDelhi/comments/1uwm6kh/comment/oxmj2bh/) [Comment on the post "What is delhi for you?"]. Reddit.
+- Superb_Sweet_6098. (2026, July 15). [City of extremes! If you know you know](https://www.reddit.com/r/NewDelhi/comments/1uwm6kh/comment/oxmj2bh/) [Comment on the post "What is delhi for you?"]. Reddit.
+
+### Data Sources and Tools
+
+| Component | Source / Tool |
+|---|---|
+| LLM-generated descriptions | u:ai – University of Vienna |
+| Human-written descriptions | Websites and Reddit (source URLs provided in the dataset) |
+| Entity extraction | [GLiNER](https://github.com/urchade/GLiNER) |
+| Geocoding | [Nominatim](https://nominatim.org/) and ArcGIS |
+| Text embeddings | OpenAI `text-embedding-3-large` |
+
+## 8. License
+
+The original datasets, figures and analysis results produced for this project are licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), to the extent that the author holds the necessary rights.
+
+The material may be freely used, shared and adapted with appropriate attribution.
+
+Third-party content, including human-written descriptions collected from websites and Reddit, remains subject to its respective copyright and licensing terms.
